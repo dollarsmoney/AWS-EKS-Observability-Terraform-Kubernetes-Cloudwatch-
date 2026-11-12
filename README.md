@@ -7,7 +7,7 @@
 ![Security](https://img.shields.io/badge/scans-Trivy%20%7C%20Checkov%20%7C%20SonarQube%20%7C%20ZAP-2ea44f)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-I built this stack from raw Terraform resources, with no community modules. It runs a private **Amazon EKS** cluster, **RDS PostgreSQL** and **ElastiCache Redis**, and an **Amazon CloudWatch** layer monitors all of it: metrics, logs, alarms, dashboards and alert routing. I deployed it to a real AWS account (99 resources). A GitHub Actions pipeline lints it, runs security scans, and runs `terraform plan` against the live state.
+I built this stack from raw Terraform resources, with no community modules. It runs a private **Amazon EKS** cluster, **RDS PostgreSQL** and **ElastiCache Redis**, and an **Amazon CloudWatch** layer monitors all of it: metrics, logs, alarms, dashboards and alert routing. I deployed it to a real AWS account (99 resources). A GitHub Actions pipeline lints it, runs security scans, and runs `terraform plan` against the live state
 
 ![Architecture](docs/images/architecture.png)
 
